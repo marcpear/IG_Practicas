@@ -52,7 +52,7 @@ Abre el enlace de [CodeSandbox](https://dlwpjq.csb.app/) para ejecutar el juego 
 - `@tweenjs/tween.js`
 
 **Vistas de la ejecución:**
-[Vista de la caseta y las cintas](Resultados/resultado.gif)
+![Vista de la caseta y las cintas](Resultados/resultado.gif)
 
 ## Uso de IA
 
